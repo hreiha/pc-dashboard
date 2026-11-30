@@ -1,20 +1,20 @@
 {
-  "generatedUtc": "2026-11-29T22:01:15.034Z",
+  "generatedUtc": "2026-11-30T01:50:35.502Z",
   "periodLabel": "Nov 2026",
   "priorLabel": "Oct 2026",
   "people": {
-    "headcount": 300,
+    "headcount": 303,
     "headcountPrior": 300,
-    "female": 79,
-    "male": 221,
+    "female": 80,
+    "male": 223,
     "genderNotRecorded": 0,
-    "femalePct": "26.3",
+    "femalePct": "26.4",
     "femalePctPrior": "26.3",
     "leaversMonth": 5,
     "leaversMonthPrior": 14,
     "leaversVoluntaryMonth": 5,
     "leaversVoluntaryMonthPrior": 14,
-    "hiresMonth": 5,
+    "hiresMonth": 8,
     "hiresMonthPrior": 5,
     "churnTotal": "38.3",
     "churnTotalPrior": "39.4",
@@ -34,7 +34,7 @@
     "gpgMeanPrior": "0.0",
     "gpgMedian": "0.0",
     "gpgMedianPrior": "0.0",
-    "avgHeadcountLtm": "323.5"
+    "avgHeadcountLtm": "323.8"
   },
   "turnoverPeriods": [
     {
@@ -32470,23 +32470,23 @@
       "location": "Sydney",
       "costCentre": "Sydney",
       "discipline": "Electrical",
-      "headcount": 9,
+      "headcount": 10,
       "headcountPrior": 9,
       "female": 3,
       "femalePrior": 3,
-      "male": 6,
+      "male": 7,
       "genderNotRecorded": 0,
-      "femalePct": "33.3",
+      "femalePct": "30.0",
       "femalePctPrior": "33.3",
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
       "leaversMonthPrior": 2,
       "leaversVoluntaryMonth": 0,
       "leaversVoluntaryMonthPrior": 2,
-      "avgHeadcountLtm": "12.5",
-      "churnTotal": "40.0",
-      "churnVoluntary": "40.0",
+      "avgHeadcountLtm": "12.6",
+      "churnTotal": "39.7",
+      "churnVoluntary": "39.7",
       "turnoverPeriods": [
         {
           "key": "ltm",
@@ -32638,7 +32638,7 @@
         },
         {
           "month": "Nov",
-          "headcount": 9
+          "headcount": 10
         }
       ],
       "months": [
@@ -33114,16 +33114,22 @@
         {
           "key": "2026-11",
           "label": "Nov 2026",
-          "headcountEnd": 9,
+          "headcountEnd": 10,
           "femaleEnd": 3,
           "entityEnd": {
-            "AU": 9,
+            "AU": 10,
             "UK": 0
           },
-          "hires": 0,
+          "hires": 1,
           "leavers": 0,
           "leaversVoluntary": 0,
-          "hireNames": [],
+          "hireNames": [
+            {
+              "name": "Asaad Al-Hilali",
+              "date": "2026-11-30T00:00:00+00:00",
+              "costCentre": "Sydney"
+            }
+          ],
           "leaverNames": []
         }
       ],
@@ -33452,7 +33458,13 @@
         }
       ],
       "last30": {
-        "hireNames": [],
+        "hireNames": [
+          {
+            "name": "Asaad Al-Hilali",
+            "date": "2026-11-30T00:00:00+00:00",
+            "costCentre": "Sydney"
+          }
+        ],
         "leaverNames": []
       }
     },
@@ -39668,21 +39680,21 @@
       "location": "Brisbane",
       "costCentre": "Brisbane",
       "discipline": "Intern",
-      "headcount": 1,
+      "headcount": 2,
       "headcountPrior": 1,
-      "female": 1,
+      "female": 2,
       "femalePrior": 1,
       "male": 0,
       "genderNotRecorded": 0,
       "femalePct": "100.0",
       "femalePctPrior": "100.0",
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "hiresMonthPrior": 1,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
       "leaversVoluntaryMonthPrior": 0,
-      "avgHeadcountLtm": "0.2",
+      "avgHeadcountLtm": "0.3",
       "churnTotal": "0.0",
       "churnVoluntary": "0.0",
       "turnoverPeriods": [
@@ -39836,7 +39848,7 @@
         },
         {
           "month": "Nov",
-          "headcount": 1
+          "headcount": 2
         }
       ],
       "months": [
@@ -40194,16 +40206,22 @@
         {
           "key": "2026-11",
           "label": "Nov 2026",
-          "headcountEnd": 1,
-          "femaleEnd": 1,
+          "headcountEnd": 2,
+          "femaleEnd": 2,
           "entityEnd": {
-            "AU": 1,
+            "AU": 2,
             "UK": 0
           },
-          "hires": 0,
+          "hires": 1,
           "leavers": 0,
           "leaversVoluntary": 0,
-          "hireNames": [],
+          "hireNames": [
+            {
+              "name": "Clancy Turnbull",
+              "date": "2026-11-30T00:00:00+00:00",
+              "costCentre": "Brisbane"
+            }
+          ],
           "leaverNames": []
         }
       ],
@@ -40532,7 +40550,13 @@
         }
       ],
       "last30": {
-        "hireNames": [],
+        "hireNames": [
+          {
+            "name": "Clancy Turnbull",
+            "date": "2026-11-30T00:00:00+00:00",
+            "costCentre": "Brisbane"
+          }
+        ],
         "leaverNames": []
       }
     },
@@ -78598,22 +78622,22 @@
       "location": "Sydney",
       "costCentre": "Sydney",
       "discipline": "Intern",
-      "headcount": 4,
+      "headcount": 5,
       "headcountPrior": 3,
       "female": 1,
       "femalePrior": 1,
-      "male": 3,
+      "male": 4,
       "genderNotRecorded": 0,
-      "femalePct": "25.0",
+      "femalePct": "20.0",
       "femalePctPrior": "33.3",
-      "hiresMonth": 1,
+      "hiresMonth": 2,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
       "leaversVoluntaryMonthPrior": 0,
-      "avgHeadcountLtm": "3.5",
-      "churnTotal": "57.1",
+      "avgHeadcountLtm": "3.6",
+      "churnTotal": "55.8",
       "churnVoluntary": "0.0",
       "turnoverPeriods": [
         {
@@ -78766,7 +78790,7 @@
         },
         {
           "month": "Nov",
-          "headcount": 4
+          "headcount": 5
         }
       ],
       "months": [
@@ -79157,19 +79181,24 @@
         {
           "key": "2026-11",
           "label": "Nov 2026",
-          "headcountEnd": 4,
+          "headcountEnd": 5,
           "femaleEnd": 1,
           "entityEnd": {
-            "AU": 4,
+            "AU": 5,
             "UK": 0
           },
-          "hires": 1,
+          "hires": 2,
           "leavers": 0,
           "leaversVoluntary": 0,
           "hireNames": [
             {
               "name": "Jackie Wu",
               "date": "2026-11-02T00:00:00+00:00",
+              "costCentre": "Sydney"
+            },
+            {
+              "name": "John Kenny",
+              "date": "2026-11-30T00:00:00+00:00",
               "costCentre": "Sydney"
             }
           ],
@@ -79505,6 +79534,11 @@
           {
             "name": "Jackie Wu",
             "date": "2026-11-02T00:00:00+00:00",
+            "costCentre": "Sydney"
+          },
+          {
+            "name": "John Kenny",
+            "date": "2026-11-30T00:00:00+00:00",
             "costCentre": "Sydney"
           }
         ],
@@ -103084,12 +103118,12 @@
     {
       "code": "AU",
       "name": "ADP Australia",
-      "headcount": 286,
+      "headcount": 289,
       "headcountPrior": 286,
-      "female": 75,
-      "femalePct": "26.2",
+      "female": 76,
+      "femalePct": "26.3",
       "leaversMonth": 5,
-      "hiresMonth": 5,
+      "hiresMonth": 8,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     },
@@ -103189,16 +103223,16 @@
     },
     {
       "code": "Sydney",
-      "headcount": 57,
+      "headcount": 59,
       "female": 11,
-      "femalePct": "19.3",
+      "femalePct": "18.6",
       "leaversLtm": 35,
       "leaversVoluntary": 28,
       "leaversRegrettable": 0,
-      "churnTotal": "52.3",
-      "churnVoluntary": "41.8",
+      "churnTotal": "52.2",
+      "churnVoluntary": "41.7",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "66.9",
+      "avgHeadcountLtm": "67.1",
       "openRoles": 2
     },
     {
@@ -103217,16 +103251,16 @@
     },
     {
       "code": "Brisbane",
-      "headcount": 35,
-      "female": 11,
-      "femalePct": "31.4",
+      "headcount": 36,
+      "female": 12,
+      "femalePct": "33.3",
       "leaversLtm": 10,
       "leaversVoluntary": 8,
       "leaversRegrettable": 0,
-      "churnTotal": "29.1",
+      "churnTotal": "29.0",
       "churnVoluntary": "23.2",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "34.4",
+      "avgHeadcountLtm": "34.5",
       "openRoles": 4
     },
     {
@@ -103315,25 +103349,25 @@
     },
     {
       "name": "Sydney",
-      "headcount": 79,
+      "headcount": 81,
       "female": 19,
-      "femalePct": "24.1",
+      "femalePct": "23.5",
       "leaversLtm": 43,
       "leaversVoluntary": 34,
-      "churnTotal": "46.7",
-      "churnVoluntary": "36.9",
-      "avgHeadcountLtm": "92.2",
+      "churnTotal": "46.6",
+      "churnVoluntary": "36.8",
+      "avgHeadcountLtm": "92.3",
       "activeRoles": 8
     },
     {
       "name": "Brisbane",
-      "headcount": 50,
-      "female": 17,
-      "femalePct": "34.0",
+      "headcount": 51,
+      "female": 18,
+      "femalePct": "35.3",
       "leaversLtm": 18,
       "leaversVoluntary": 13,
       "churnTotal": "35.8",
-      "churnVoluntary": "25.9",
+      "churnVoluntary": "25.8",
       "avgHeadcountLtm": "50.3",
       "activeRoles": 9
     },
@@ -103421,7 +103455,7 @@
     },
     {
       "month": "Nov",
-      "headcount": 300
+      "headcount": 303
     }
   ],
   "dataQuality": {
@@ -103431,8 +103465,8 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 17,
-    "excludedNoSalary": 300,
+    "notYetStarted": 14,
+    "excludedNoSalary": 303,
     "casualsConverted": 66,
     "partTimeConverted": 45
   }
