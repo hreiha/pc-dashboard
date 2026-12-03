@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-03T00:01:01.753Z",
+  "generatedUtc": "2026-12-03T02:01:06.641Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -103942,7 +103942,7 @@
     },
     {
       "stage": "2nd Interview",
-      "count": 2
+      "count": 1
     },
     {
       "stage": "Declined",
@@ -103966,6 +103966,10 @@
     },
     {
       "stage": "Withdrawn",
+      "count": 1
+    },
+    {
+      "stage": "References",
       "count": 1
     },
     {
