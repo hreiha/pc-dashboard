@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-03T20:27:32.932Z",
+  "generatedUtc": "2026-12-03T23:00:53.301Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -103912,7 +103912,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 24,
+    "openRoles": 23,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -103932,7 +103932,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 7
+      "count": 6
     }
   ],
   "stageDetail": [
@@ -103971,10 +103971,6 @@
     {
       "stage": "Withdrawn",
       "count": 1
-    },
-    {
-      "stage": "References",
-      "count": 1
     }
   ],
   "costCentres": [
@@ -104004,7 +104000,7 @@
       "churnVoluntary": "41.1",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "65.8",
-      "openRoles": 2
+      "openRoles": 1
     },
     {
       "code": "NAT-SPL",
@@ -104128,7 +104124,7 @@
       "churnTotal": "45.3",
       "churnVoluntary": "36.4",
       "avgHeadcountLtm": "90.6",
-      "activeRoles": 7
+      "activeRoles": 6
     },
     {
       "name": "Brisbane",
