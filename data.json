@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-03T03:01:06.566Z",
+  "generatedUtc": "2026-12-03T04:00:59.275Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -103912,7 +103912,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 25,
+    "openRoles": 24,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -103932,7 +103932,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 8
+      "count": 7
     }
   ],
   "stageDetail": [
@@ -103966,7 +103966,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 4
+      "count": 3
     },
     {
       "stage": "Withdrawn",
@@ -104032,7 +104032,7 @@
       "churnVoluntary": "20.2",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "34.6",
-      "openRoles": 3
+      "openRoles": 2
     },
     {
       "code": "NAT-CORP",
@@ -104140,7 +104140,7 @@
       "churnTotal": "31.8",
       "churnVoluntary": "21.9",
       "avgHeadcountLtm": "50.3",
-      "activeRoles": 7
+      "activeRoles": 6
     },
     {
       "name": "Adelaide",
