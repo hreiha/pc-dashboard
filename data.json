@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-03T02:01:06.641Z",
+  "generatedUtc": "2026-12-03T03:01:06.566Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -103880,7 +103880,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1097,
+    "recordsWithStartDate": 1098,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -103942,11 +103942,11 @@
     },
     {
       "stage": "2nd Interview",
-      "count": 1
+      "count": 2
     },
     {
       "stage": "Declined",
-      "count": 3
+      "count": 2
     },
     {
       "stage": "Needs approval",
@@ -103958,11 +103958,15 @@
     },
     {
       "stage": "Present to HM",
-      "count": 3
+      "count": 2
     },
     {
       "stage": "Offered",
       "count": 1
+    },
+    {
+      "stage": "1st Interview",
+      "count": 4
     },
     {
       "stage": "Withdrawn",
@@ -103971,10 +103975,6 @@
     {
       "stage": "References",
       "count": 1
-    },
-    {
-      "stage": "1st Interview",
-      "count": 3
     }
   ],
   "costCentres": [
@@ -104236,7 +104236,7 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 16,
+    "notYetStarted": 17,
     "excludedNoSalary": 303,
     "casualsConverted": 68,
     "partTimeConverted": 46
