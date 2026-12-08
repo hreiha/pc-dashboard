@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-08T22:01:12.911Z",
+  "generatedUtc": "2026-12-08T23:00:59.165Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104005,7 +104005,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 25,
+    "openRoles": 26,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104025,7 +104025,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 8
+      "count": 9
     }
   ],
   "stageDetail": [
@@ -104067,6 +104067,10 @@
     },
     {
       "stage": "SC Approval Pending",
+      "count": 1
+    },
+    {
+      "stage": "Offer Pending",
       "count": 1
     }
   ],
@@ -104181,7 +104185,7 @@
       "churnVoluntary": "21.6",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "13.9",
-      "openRoles": 1
+      "openRoles": 2
     },
     {
       "code": "NAT-DIG",
@@ -104257,7 +104261,7 @@
       "churnTotal": "28.7",
       "churnVoluntary": "21.6",
       "avgHeadcountLtm": "13.9",
-      "activeRoles": 1
+      "activeRoles": 2
     },
     {
       "name": "Gold Coast",
