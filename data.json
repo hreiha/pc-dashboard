@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-10T03:00:57.199Z",
+  "generatedUtc": "2026-12-10T08:44:55.099Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -95250,6 +95250,879 @@
       }
     },
     {
+      "location": "Sydney",
+      "costCentre": "Melbourne",
+      "discipline": "Electrical",
+      "headcount": 0,
+      "headcountPrior": 0,
+      "female": 0,
+      "femalePrior": 0,
+      "male": 0,
+      "genderNotRecorded": 0,
+      "femalePct": "0.0",
+      "femalePctPrior": "0.0",
+      "hiresMonth": 0,
+      "hiresMonthPrior": 0,
+      "leaversMonth": 0,
+      "leaversMonthPrior": 0,
+      "leaversVoluntaryMonth": 0,
+      "leaversVoluntaryMonthPrior": 0,
+      "avgHeadcountLtm": "0.0",
+      "churnTotal": "0.0",
+      "churnVoluntary": "0.0",
+      "turnoverPeriods": [
+        {
+          "key": "ltm",
+          "label": "Rolling 12 months",
+          "months": 11,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        },
+        {
+          "key": "ytd",
+          "label": "Year to date",
+          "months": 11,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        },
+        {
+          "key": "fytd",
+          "label": "FYTD",
+          "months": 5,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        },
+        {
+          "key": "last6",
+          "label": "Last 6 months",
+          "months": 5,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        },
+        {
+          "key": "last3",
+          "label": "Last 3 months",
+          "months": 2,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        },
+        {
+          "key": "lastcy",
+          "label": "2025",
+          "months": 12,
+          "avgHeadcount": "0.0",
+          "avgHeadcountValue": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "leaversRegrettable": 0,
+          "total": "0.0",
+          "voluntary": "0.0",
+          "regrettable": "0.0",
+          "totalAnnualised": "0.0",
+          "voluntaryAnnualised": "0.0",
+          "regrettableShareOfLeavers": "0.0",
+          "rehireFlagMissing": 0
+        }
+      ],
+      "headcountTrend": [
+        {
+          "month": "Jan",
+          "headcount": 0
+        },
+        {
+          "month": "Feb",
+          "headcount": 0
+        },
+        {
+          "month": "Mar",
+          "headcount": 0
+        },
+        {
+          "month": "Apr",
+          "headcount": 0
+        },
+        {
+          "month": "May",
+          "headcount": 0
+        },
+        {
+          "month": "Jun",
+          "headcount": 0
+        },
+        {
+          "month": "Jul",
+          "headcount": 0
+        },
+        {
+          "month": "Aug",
+          "headcount": 0
+        },
+        {
+          "month": "Sep",
+          "headcount": 0
+        },
+        {
+          "month": "Oct",
+          "headcount": 0
+        },
+        {
+          "month": "Nov",
+          "headcount": 0
+        },
+        {
+          "month": "Dec",
+          "headcount": 0
+        }
+      ],
+      "months": [
+        {
+          "key": "2025-01",
+          "label": "Jan 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-02",
+          "label": "Feb 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-03",
+          "label": "Mar 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-04",
+          "label": "Apr 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-05",
+          "label": "May 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-06",
+          "label": "Jun 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-07",
+          "label": "Jul 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-08",
+          "label": "Aug 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-09",
+          "label": "Sep 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-10",
+          "label": "Oct 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-11",
+          "label": "Nov 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2025-12",
+          "label": "Dec 2025",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-01",
+          "label": "Jan 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-02",
+          "label": "Feb 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-03",
+          "label": "Mar 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-04",
+          "label": "Apr 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-05",
+          "label": "May 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-06",
+          "label": "Jun 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-07",
+          "label": "Jul 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-08",
+          "label": "Aug 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-09",
+          "label": "Sep 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-10",
+          "label": "Oct 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-11",
+          "label": "Nov 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "headcountEnd": 0,
+          "femaleEnd": 0,
+          "entityEnd": {
+            "AU": 0,
+            "UK": 0
+          },
+          "hires": 0,
+          "leavers": 0,
+          "leaversVoluntary": 0,
+          "hireNames": [],
+          "leaverNames": []
+        }
+      ],
+      "turnoverSeries": [
+        {
+          "k": "2023-01",
+          "label": "Jan 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-02",
+          "label": "Feb 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-03",
+          "label": "Mar 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-04",
+          "label": "Apr 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-05",
+          "label": "May 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-06",
+          "label": "Jun 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-07",
+          "label": "Jul 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-08",
+          "label": "Aug 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-09",
+          "label": "Sep 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-10",
+          "label": "Oct 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-11",
+          "label": "Nov 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2023-12",
+          "label": "Dec 2023",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-01",
+          "label": "Jan 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-02",
+          "label": "Feb 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-03",
+          "label": "Mar 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-04",
+          "label": "Apr 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-05",
+          "label": "May 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-06",
+          "label": "Jun 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-07",
+          "label": "Jul 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-08",
+          "label": "Aug 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-09",
+          "label": "Sep 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-10",
+          "label": "Oct 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-11",
+          "label": "Nov 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2024-12",
+          "label": "Dec 2024",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-01",
+          "label": "Jan 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-02",
+          "label": "Feb 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-03",
+          "label": "Mar 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-04",
+          "label": "Apr 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-05",
+          "label": "May 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-06",
+          "label": "Jun 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-07",
+          "label": "Jul 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-08",
+          "label": "Aug 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-09",
+          "label": "Sep 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-10",
+          "label": "Oct 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-11",
+          "label": "Nov 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2025-12",
+          "label": "Dec 2025",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-01",
+          "label": "Jan 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-02",
+          "label": "Feb 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-03",
+          "label": "Mar 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-04",
+          "label": "Apr 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-05",
+          "label": "May 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-06",
+          "label": "Jun 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-07",
+          "label": "Jul 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-08",
+          "label": "Aug 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-09",
+          "label": "Sep 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-10",
+          "label": "Oct 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        },
+        {
+          "k": "2026-11",
+          "label": "Nov 2026",
+          "h": 0,
+          "l": 0,
+          "v": 0
+        }
+      ],
+      "last30": {
+        "hireNames": [],
+        "leaverNames": []
+      }
+    },
+    {
       "location": "London",
       "costCentre": "London",
       "discipline": "Leadership",
@@ -103983,7 +104856,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1099,
+    "recordsWithStartDate": 1100,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -104343,7 +105216,7 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 14,
+    "notYetStarted": 15,
     "excludedNoSalary": 303,
     "casualsConverted": 68,
     "partTimeConverted": 46
