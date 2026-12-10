@@ -1,40 +1,40 @@
 {
-  "generatedUtc": "2026-12-09T04:36:14.612Z",
+  "generatedUtc": "2026-12-10T00:01:01.843Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
-    "headcount": 304,
+    "headcount": 303,
     "headcountPrior": 303,
-    "female": 80,
+    "female": 79,
     "male": 224,
     "genderNotRecorded": 0,
-    "femalePct": "26.3",
+    "femalePct": "26.1",
     "femalePctPrior": "26.4",
     "leaversMonth": 10,
     "leaversMonthPrior": 11,
-    "leaversVoluntaryMonth": 9,
+    "leaversVoluntaryMonth": 10,
     "leaversVoluntaryMonthPrior": 11,
     "hiresMonth": 8,
     "hiresMonthPrior": 8,
     "churnTotal": "37.4",
     "churnTotalPrior": "38.3",
-    "churnVoluntary": "28.0",
+    "churnVoluntary": "28.4",
     "churnVoluntaryPrior": "28.7",
     "ytdTotal": "19.7",
-    "ytdVoluntary": "15.2",
+    "ytdVoluntary": "15.5",
     "regrettableLtm": "0.0",
     "regrettableCountLtm": 0,
     "regrettableShareOfLeavers": "0.0",
     "rehireFlagMissing": 120,
     "ytdAnnualisedTotal": "39.5",
     "ytdAnnualisedTotalPrior": "43.5",
-    "ytdAnnualisedVoluntary": "30.4",
+    "ytdAnnualisedVoluntary": "31.1",
     "ytdAnnualisedVoluntaryPrior": "33.4",
     "gpgMean": "0.0",
     "gpgMeanPrior": "0.0",
     "gpgMedian": "0.0",
     "gpgMedianPrior": "0.0",
-    "avgHeadcountLtm": "321.0"
+    "avgHeadcountLtm": "320.9"
   },
   "turnoverPeriods": [
     {
@@ -44,13 +44,13 @@
       "avgHeadcount": "322.5",
       "avgHeadcountValue": 322.54545454545456,
       "leavers": 120,
-      "leaversVoluntary": 90,
+      "leaversVoluntary": 91,
       "leaversRegrettable": 0,
       "total": "37.2",
-      "voluntary": "27.9",
+      "voluntary": "28.2",
       "regrettable": "0.0",
       "totalAnnualised": "40.6",
-      "voluntaryAnnualised": "30.4",
+      "voluntaryAnnualised": "30.8",
       "regrettableShareOfLeavers": "0.0",
       "rehireFlagMissing": 120
     },
@@ -61,13 +61,13 @@
       "avgHeadcount": "322.5",
       "avgHeadcountValue": 322.54545454545456,
       "leavers": 120,
-      "leaversVoluntary": 90,
+      "leaversVoluntary": 91,
       "leaversRegrettable": 0,
       "total": "37.2",
-      "voluntary": "27.9",
+      "voluntary": "28.2",
       "regrettable": "0.0",
       "totalAnnualised": "40.6",
-      "voluntaryAnnualised": "30.4",
+      "voluntaryAnnualised": "30.8",
       "regrettableShareOfLeavers": "0.0",
       "rehireFlagMissing": 120
     },
@@ -78,13 +78,13 @@
       "avgHeadcount": "310.0",
       "avgHeadcountValue": 310,
       "leavers": 61,
-      "leaversVoluntary": 47,
+      "leaversVoluntary": 48,
       "leaversRegrettable": 0,
       "total": "19.7",
-      "voluntary": "15.2",
+      "voluntary": "15.5",
       "regrettable": "0.0",
       "totalAnnualised": "47.3",
-      "voluntaryAnnualised": "36.5",
+      "voluntaryAnnualised": "37.2",
       "regrettableShareOfLeavers": "0.0",
       "rehireFlagMissing": 61
     },
@@ -95,13 +95,13 @@
       "avgHeadcount": "310.0",
       "avgHeadcountValue": 310,
       "leavers": 61,
-      "leaversVoluntary": 47,
+      "leaversVoluntary": 48,
       "leaversRegrettable": 0,
       "total": "19.7",
-      "voluntary": "15.2",
+      "voluntary": "15.5",
       "regrettable": "0.0",
       "totalAnnualised": "47.3",
-      "voluntaryAnnualised": "36.5",
+      "voluntaryAnnualised": "37.2",
       "regrettableShareOfLeavers": "0.0",
       "rehireFlagMissing": 61
     },
@@ -112,13 +112,13 @@
       "avgHeadcount": "301.5",
       "avgHeadcountValue": 301.5,
       "leavers": 24,
-      "leaversVoluntary": 23,
+      "leaversVoluntary": 24,
       "leaversRegrettable": 0,
       "total": "8.0",
-      "voluntary": "7.6",
+      "voluntary": "8.0",
       "regrettable": "0.0",
       "totalAnnualised": "48.0",
-      "voluntaryAnnualised": "45.6",
+      "voluntaryAnnualised": "48.0",
       "regrettableShareOfLeavers": "0.0",
       "rehireFlagMissing": 24
     },
@@ -13616,23 +13616,23 @@
       "location": "Brisbane",
       "costCentre": "Brisbane",
       "discipline": "Mechanical",
-      "headcount": 7,
+      "headcount": 6,
       "headcountPrior": 6,
-      "female": 2,
+      "female": 1,
       "femalePrior": 2,
       "male": 5,
       "genderNotRecorded": 0,
-      "femalePct": "28.6",
+      "femalePct": "16.7",
       "femalePctPrior": "33.3",
       "hiresMonth": 1,
       "hiresMonthPrior": 0,
       "leaversMonth": 1,
       "leaversMonthPrior": 0,
-      "leaversVoluntaryMonth": 0,
+      "leaversVoluntaryMonth": 1,
       "leaversVoluntaryMonthPrior": 0,
-      "avgHeadcountLtm": "6.7",
-      "churnTotal": "45.0",
-      "churnVoluntary": "30.0",
+      "avgHeadcountLtm": "6.6",
+      "churnTotal": "45.6",
+      "churnVoluntary": "45.6",
       "turnoverPeriods": [
         {
           "key": "ltm",
@@ -13641,13 +13641,13 @@
           "avgHeadcount": "6.6",
           "avgHeadcountValue": 6.636363636363637,
           "leavers": 3,
-          "leaversVoluntary": 2,
+          "leaversVoluntary": 3,
           "leaversRegrettable": 0,
           "total": "45.2",
-          "voluntary": "30.1",
+          "voluntary": "45.2",
           "regrettable": "0.0",
           "totalAnnualised": "49.3",
-          "voluntaryAnnualised": "32.8",
+          "voluntaryAnnualised": "49.3",
           "regrettableShareOfLeavers": "0.0",
           "rehireFlagMissing": 3
         },
@@ -13658,13 +13658,13 @@
           "avgHeadcount": "6.6",
           "avgHeadcountValue": 6.636363636363637,
           "leavers": 3,
-          "leaversVoluntary": 2,
+          "leaversVoluntary": 3,
           "leaversRegrettable": 0,
           "total": "45.2",
-          "voluntary": "30.1",
+          "voluntary": "45.2",
           "regrettable": "0.0",
           "totalAnnualised": "49.3",
-          "voluntaryAnnualised": "32.8",
+          "voluntaryAnnualised": "49.3",
           "regrettableShareOfLeavers": "0.0",
           "rehireFlagMissing": 3
         },
@@ -13675,13 +13675,13 @@
           "avgHeadcount": "6.0",
           "avgHeadcountValue": 6,
           "leavers": 2,
-          "leaversVoluntary": 1,
+          "leaversVoluntary": 2,
           "leaversRegrettable": 0,
           "total": "33.3",
-          "voluntary": "16.7",
+          "voluntary": "33.3",
           "regrettable": "0.0",
           "totalAnnualised": "79.9",
-          "voluntaryAnnualised": "40.1",
+          "voluntaryAnnualised": "79.9",
           "regrettableShareOfLeavers": "0.0",
           "rehireFlagMissing": 2
         },
@@ -13692,13 +13692,13 @@
           "avgHeadcount": "6.0",
           "avgHeadcountValue": 6,
           "leavers": 2,
-          "leaversVoluntary": 1,
+          "leaversVoluntary": 2,
           "leaversRegrettable": 0,
           "total": "33.3",
-          "voluntary": "16.7",
+          "voluntary": "33.3",
           "regrettable": "0.0",
           "totalAnnualised": "79.9",
-          "voluntaryAnnualised": "40.1",
+          "voluntaryAnnualised": "79.9",
           "regrettableShareOfLeavers": "0.0",
           "rehireFlagMissing": 2
         },
@@ -13709,13 +13709,13 @@
           "avgHeadcount": "6.0",
           "avgHeadcountValue": 6,
           "leavers": 1,
-          "leaversVoluntary": 0,
+          "leaversVoluntary": 1,
           "leaversRegrettable": 0,
           "total": "16.7",
-          "voluntary": "0.0",
+          "voluntary": "16.7",
           "regrettable": "0.0",
           "totalAnnualised": "100.2",
-          "voluntaryAnnualised": "0.0",
+          "voluntaryAnnualised": "100.2",
           "regrettableShareOfLeavers": "0.0",
           "rehireFlagMissing": 1
         },
@@ -13784,7 +13784,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 7
+          "headcount": 6
         }
       ],
       "months": [
@@ -14211,15 +14211,15 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 7,
-          "femaleEnd": 2,
+          "headcountEnd": 6,
+          "femaleEnd": 1,
           "entityEnd": {
-            "AU": 7,
+            "AU": 6,
             "UK": 0
           },
           "hires": 1,
           "leavers": 1,
-          "leaversVoluntary": 0,
+          "leaversVoluntary": 1,
           "hireNames": [
             {
               "name": "Sarkis Tersakian",
@@ -14232,8 +14232,8 @@
               "name": "Bhagyashri Gore",
               "date": "2026-12-09T00:00:00+00:00",
               "costCentre": "Brisbane",
-              "type": "",
-              "voluntary": false
+              "type": "Voluntary cessation",
+              "voluntary": true
             }
           ]
         }
@@ -14582,8 +14582,8 @@
             "name": "Bhagyashri Gore",
             "date": "2026-12-09T00:00:00+00:00",
             "costCentre": "Brisbane",
-            "type": "",
-            "voluntary": false
+            "type": "Voluntary cessation",
+            "voluntary": true
           }
         ]
       }
@@ -103992,10 +103992,10 @@
     {
       "code": "AU",
       "name": "ADP Australia",
-      "headcount": 290,
+      "headcount": 289,
       "headcountPrior": 289,
-      "female": 76,
-      "femalePct": "26.2",
+      "female": 75,
+      "femalePct": "26.0",
       "leaversMonth": 9,
       "hiresMonth": 7,
       "gpgMean": "0.0",
@@ -104015,7 +104015,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 26,
+    "openRoles": 27,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104035,7 +104035,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 9
+      "count": 10
     }
   ],
   "stageDetail": [
@@ -104073,7 +104073,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 3
+      "count": 4
     },
     {
       "stage": "SC Approval Pending",
@@ -104129,16 +104129,16 @@
     },
     {
       "code": "Brisbane",
-      "headcount": 38,
-      "female": 12,
-      "femalePct": "31.6",
+      "headcount": 37,
+      "female": 11,
+      "femalePct": "29.7",
       "leaversLtm": 10,
-      "leaversVoluntary": 7,
+      "leaversVoluntary": 8,
       "leaversRegrettable": 0,
-      "churnTotal": "28.8",
-      "churnVoluntary": "20.2",
+      "churnTotal": "28.9",
+      "churnVoluntary": "23.1",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "34.7",
+      "avgHeadcountLtm": "34.6",
       "openRoles": 2
     },
     {
@@ -104181,7 +104181,7 @@
       "churnVoluntary": "18.3",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "16.4",
-      "openRoles": 2
+      "openRoles": 3
     },
     {
       "code": "London",
@@ -104239,13 +104239,13 @@
     },
     {
       "name": "Brisbane",
-      "headcount": 53,
-      "female": 18,
-      "femalePct": "34.0",
+      "headcount": 52,
+      "female": 17,
+      "femalePct": "32.7",
       "leaversLtm": 17,
-      "leaversVoluntary": 11,
+      "leaversVoluntary": 12,
       "churnTotal": "33.8",
-      "churnVoluntary": "21.9",
+      "churnVoluntary": "23.9",
       "avgHeadcountLtm": "50.3",
       "activeRoles": 6
     },
@@ -104333,7 +104333,7 @@
     },
     {
       "month": "Dec",
-      "headcount": 304
+      "headcount": 303
     }
   ],
   "dataQuality": {
@@ -104344,7 +104344,7 @@
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
     "notYetStarted": 14,
-    "excludedNoSalary": 304,
+    "excludedNoSalary": 303,
     "casualsConverted": 68,
     "partTimeConverted": 46
   }
