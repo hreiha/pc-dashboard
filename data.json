@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-10T00:01:01.843Z",
+  "generatedUtc": "2026-12-10T01:00:58.054Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104045,7 +104045,7 @@
     },
     {
       "stage": "2nd Interview",
-      "count": 3
+      "count": 2
     },
     {
       "stage": "Declined",
@@ -104068,16 +104068,16 @@
       "count": 1
     },
     {
+      "stage": "SC Approval Pending",
+      "count": 2
+    },
+    {
       "stage": "Withdrawn",
       "count": 1
     },
     {
       "stage": "1st Interview",
       "count": 4
-    },
-    {
-      "stage": "SC Approval Pending",
-      "count": 1
     },
     {
       "stage": "Offer Pending",
