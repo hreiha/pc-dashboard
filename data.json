@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-11T06:01:22.975Z",
+  "generatedUtc": "2026-12-11T07:00:57.500Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104942,7 +104942,7 @@
     },
     {
       "stage": "SC Approval Pending",
-      "count": 2
+      "count": 1
     },
     {
       "stage": "Withdrawn",
@@ -104954,7 +104954,7 @@
     },
     {
       "stage": "Offer Pending",
-      "count": 1
+      "count": 2
     }
   ],
   "costCentres": [
