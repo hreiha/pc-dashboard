@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-10T08:44:55.099Z",
+  "generatedUtc": "2026-12-11T03:00:51.480Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -15,7 +15,7 @@
     "leaversVoluntaryMonth": 10,
     "leaversVoluntaryMonthPrior": 11,
     "hiresMonth": 8,
-    "hiresMonthPrior": 8,
+    "hiresMonthPrior": 6,
     "churnTotal": "37.4",
     "churnTotalPrior": "38.3",
     "churnVoluntary": "28.4",
@@ -3249,7 +3249,7 @@
       "femalePct": "16.7",
       "femalePctPrior": "16.7",
       "hiresMonth": 0,
-      "hiresMonthPrior": 1,
+      "hiresMonthPrior": 0,
       "leaversMonth": 1,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 1,
@@ -87317,7 +87317,7 @@
       "femalePct": "0.0",
       "femalePctPrior": "0.0",
       "hiresMonth": 0,
-      "hiresMonthPrior": 1,
+      "hiresMonthPrior": 0,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
@@ -104856,7 +104856,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1100,
+    "recordsWithStartDate": 1101,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -104934,7 +104934,7 @@
     },
     {
       "stage": "Present to HM",
-      "count": 4
+      "count": 3
     },
     {
       "stage": "Offered",
@@ -104950,7 +104950,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 3
+      "count": 4
     },
     {
       "stage": "Offer Pending",
@@ -105216,9 +105216,9 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 15,
+    "notYetStarted": 16,
     "excludedNoSalary": 303,
     "casualsConverted": 68,
-    "partTimeConverted": 46
+    "partTimeConverted": 47
   }
 }
