@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-11T07:00:57.500Z",
+  "generatedUtc": "2026-12-11T10:00:45.473Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104856,7 +104856,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1101,
+    "recordsWithStartDate": 1102,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -105216,7 +105216,7 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 16,
+    "notYetStarted": 17,
     "excludedNoSalary": 303,
     "casualsConverted": 68,
     "partTimeConverted": 47
