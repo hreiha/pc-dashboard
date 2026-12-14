@@ -1,24 +1,24 @@
 {
-  "generatedUtc": "2026-12-13T08:24:33.660Z",
+  "generatedUtc": "2026-12-14T05:01:12.676Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
-    "headcount": 303,
+    "headcount": 304,
     "headcountPrior": 303,
-    "female": 79,
+    "female": 80,
     "male": 224,
     "genderNotRecorded": 0,
-    "femalePct": "26.1",
+    "femalePct": "26.3",
     "femalePctPrior": "26.4",
     "leaversMonth": 8,
-    "leaversMonthPrior": 13,
+    "leaversMonthPrior": 10,
     "leaversVoluntaryMonth": 8,
-    "leaversVoluntaryMonthPrior": 13,
-    "hiresMonth": 8,
+    "leaversVoluntaryMonthPrior": 10,
+    "hiresMonth": 9,
     "hiresMonthPrior": 6,
     "churnTotal": "37.4",
     "churnTotalPrior": "38.3",
-    "churnVoluntary": "28.4",
+    "churnVoluntary": "28.3",
     "churnVoluntaryPrior": "28.7",
     "ytdTotal": "19.7",
     "ytdVoluntary": "15.5",
@@ -34,7 +34,7 @@
     "gpgMeanPrior": "0.0",
     "gpgMedian": "0.0",
     "gpgMedianPrior": "0.0",
-    "avgHeadcountLtm": "320.9"
+    "avgHeadcountLtm": "321.0"
   },
   "turnoverPeriods": [
     {
@@ -302,9 +302,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "13.8",
       "churnTotal": "50.6",
       "churnVoluntary": "36.1",
@@ -7005,23 +7005,23 @@
       "location": "Melbourne",
       "costCentre": "Melbourne",
       "discipline": "Electrical",
-      "headcount": 10,
+      "headcount": 11,
       "headcountPrior": 11,
-      "female": 2,
+      "female": 3,
       "femalePrior": 2,
       "male": 8,
       "genderNotRecorded": 0,
-      "femalePct": "20.0",
+      "femalePct": "27.3",
       "femalePctPrior": "18.2",
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "hiresMonthPrior": 1,
       "leaversMonth": 1,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 1,
       "leaversVoluntaryMonthPrior": 0,
-      "avgHeadcountLtm": "12.6",
-      "churnTotal": "79.5",
-      "churnVoluntary": "63.6",
+      "avgHeadcountLtm": "12.7",
+      "churnTotal": "78.9",
+      "churnVoluntary": "63.2",
       "turnoverPeriods": [
         {
           "key": "ltm",
@@ -7173,7 +7173,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 10
+          "headcount": 11
         }
       ],
       "months": [
@@ -7680,16 +7680,22 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 10,
-          "femaleEnd": 2,
+          "headcountEnd": 11,
+          "femaleEnd": 3,
           "entityEnd": {
-            "AU": 10,
+            "AU": 11,
             "UK": 0
           },
-          "hires": 0,
+          "hires": 1,
           "leavers": 1,
           "leaversVoluntary": 1,
-          "hireNames": [],
+          "hireNames": [
+            {
+              "name": "Tze Chung",
+              "date": "2026-12-14T00:00:00+00:00",
+              "costCentre": "Melbourne"
+            }
+          ],
           "leaverNames": [
             {
               "name": "Usman Shakeel",
@@ -8033,7 +8039,13 @@
         }
       ],
       "last30": {
-        "hireNames": [],
+        "hireNames": [
+          {
+            "name": "Tze Chung",
+            "date": "2026-12-14T00:00:00+00:00",
+            "costCentre": "Melbourne"
+          }
+        ],
         "leaverNames": [
           {
             "name": "Usman Shakeel",
@@ -19934,9 +19946,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "4.8",
       "churnTotal": "42.1",
       "churnVoluntary": "21.1",
@@ -22630,9 +22642,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "5.4",
       "churnTotal": "73.8",
       "churnVoluntary": "73.8",
@@ -104849,12 +104861,12 @@
     {
       "code": "AU",
       "name": "ADP Australia",
-      "headcount": 289,
+      "headcount": 290,
       "headcountPrior": 289,
-      "female": 75,
-      "femalePct": "26.0",
+      "female": 76,
+      "femalePct": "26.2",
       "leaversMonth": 7,
-      "hiresMonth": 7,
+      "hiresMonth": 8,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     },
@@ -104902,7 +104914,7 @@
     },
     {
       "stage": "2nd Interview",
-      "count": 3
+      "count": 4
     },
     {
       "stage": "Declined",
@@ -104934,7 +104946,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 5
+      "count": 4
     },
     {
       "stage": "Offer Pending",
@@ -104944,16 +104956,16 @@
   "costCentres": [
     {
       "code": "Melbourne",
-      "headcount": 80,
-      "female": 14,
-      "femalePct": "17.5",
+      "headcount": 81,
+      "female": 15,
+      "femalePct": "18.5",
       "leaversLtm": 43,
       "leaversVoluntary": 32,
       "leaversRegrettable": 0,
-      "churnTotal": "48.0",
+      "churnTotal": "47.9",
       "churnVoluntary": "35.7",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "89.7",
+      "avgHeadcountLtm": "89.8",
       "openRoles": 7
     },
     {
@@ -105072,14 +105084,14 @@
   "locations": [
     {
       "name": "Melbourne",
-      "headcount": 134,
-      "female": 34,
-      "femalePct": "25.4",
+      "headcount": 135,
+      "female": 35,
+      "femalePct": "25.9",
       "leaversLtm": 52,
       "leaversVoluntary": 38,
       "churnTotal": "36.2",
-      "churnVoluntary": "26.5",
-      "avgHeadcountLtm": "143.7",
+      "churnVoluntary": "26.4",
+      "avgHeadcountLtm": "143.8",
       "activeRoles": 10
     },
     {
@@ -105190,7 +105202,7 @@
     },
     {
       "month": "Dec",
-      "headcount": 303
+      "headcount": 304
     }
   ],
   "dataQuality": {
@@ -105200,8 +105212,8 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 17,
-    "excludedNoSalary": 303,
+    "notYetStarted": 16,
+    "excludedNoSalary": 304,
     "casualsConverted": 68,
     "partTimeConverted": 47
   }
