@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-14T10:00:54.673Z",
+  "generatedUtc": "2026-12-15T07:01:15.719Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -11,9 +11,9 @@
     "femalePct": "26.3",
     "femalePctPrior": "26.4",
     "leaversMonth": 8,
-    "leaversMonthPrior": 10,
+    "leaversMonthPrior": 5,
     "leaversVoluntaryMonth": 8,
-    "leaversVoluntaryMonthPrior": 10,
+    "leaversVoluntaryMonthPrior": 5,
     "hiresMonth": 9,
     "hiresMonthPrior": 6,
     "churnTotal": "37.4",
@@ -6028,9 +6028,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 2,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 2,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "12.2",
       "churnTotal": "49.3",
       "churnVoluntary": "49.3",
@@ -32760,9 +32760,9 @@
       "hiresMonth": 1,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "12.3",
       "churnTotal": "40.5",
       "churnVoluntary": "40.5",
@@ -63169,9 +63169,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 1,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "4.8",
       "churnTotal": "20.7",
       "churnVoluntary": "20.7",
@@ -95260,9 +95260,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "1.1",
       "churnTotal": "92.3",
       "churnVoluntary": "92.3",
@@ -104011,7 +104011,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 26,
+    "openRoles": 25,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104031,7 +104031,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 9
+      "count": 8
     }
   ],
   "stageDetail": [
@@ -104073,7 +104073,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 4
+      "count": 3
     }
   ],
   "costCentres": [
@@ -104173,7 +104173,7 @@
       "churnVoluntary": "18.3",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "16.4",
-      "openRoles": 3
+      "openRoles": 2
     },
     {
       "code": "London",
