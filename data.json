@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-15T14:55:44.929Z",
+  "generatedUtc": "2026-12-16T03:00:53.189Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104011,7 +104011,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 25,
+    "openRoles": 24,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104019,7 +104019,7 @@
   "pipeline": [
     {
       "stage": "2. Search & Prepare",
-      "count": 12
+      "count": 11
     },
     {
       "stage": "4. Role On Hold",
@@ -104038,10 +104038,6 @@
     {
       "stage": "Phone Screen",
       "count": 5
-    },
-    {
-      "stage": "2nd Interview",
-      "count": 4
     },
     {
       "stage": "Declined",
@@ -104068,12 +104064,20 @@
       "count": 1
     },
     {
+      "stage": "2nd Interview",
+      "count": 2
+    },
+    {
       "stage": "Withdrawn",
       "count": 1
     },
     {
       "stage": "1st Interview",
       "count": 3
+    },
+    {
+      "stage": "References",
+      "count": 1
     }
   ],
   "costCentres": [
@@ -104159,7 +104163,7 @@
       "churnVoluntary": "30.8",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "26.0",
-      "openRoles": 2
+      "openRoles": 1
     },
     {
       "code": "Adelaide",
@@ -104215,7 +104219,7 @@
       "churnTotal": "36.2",
       "churnVoluntary": "26.4",
       "avgHeadcountLtm": "143.8",
-      "activeRoles": 10
+      "activeRoles": 9
     },
     {
       "name": "Sydney",
@@ -104251,7 +104255,7 @@
       "churnTotal": "21.7",
       "churnVoluntary": "16.3",
       "avgHeadcountLtm": "18.4",
-      "activeRoles": 2
+      "activeRoles": 3
     },
     {
       "name": "London",
