@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-16T03:00:53.189Z",
+  "generatedUtc": "2026-12-16T04:00:52.852Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104061,7 +104061,7 @@
     },
     {
       "stage": "SC Approval Pending",
-      "count": 1
+      "count": 2
     },
     {
       "stage": "2nd Interview",
@@ -104074,10 +104074,6 @@
     {
       "stage": "1st Interview",
       "count": 3
-    },
-    {
-      "stage": "References",
-      "count": 1
     }
   ],
   "costCentres": [
