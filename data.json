@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-16T23:00:54.867Z",
+  "generatedUtc": "2026-12-17T01:00:50.803Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -103979,7 +103979,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1102,
+    "recordsWithStartDate": 1103,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -104011,7 +104011,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 24,
+    "openRoles": 23,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104031,7 +104031,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 8
+      "count": 7
     }
   ],
   "stageDetail": [
@@ -104041,7 +104041,7 @@
     },
     {
       "stage": "Declined",
-      "count": 4
+      "count": 5
     },
     {
       "stage": "Needs approval",
@@ -104061,7 +104061,7 @@
     },
     {
       "stage": "SC Approval Pending",
-      "count": 2
+      "count": 1
     },
     {
       "stage": "Withdrawn",
@@ -104069,7 +104069,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 3
+      "count": 2
     },
     {
       "stage": "2nd Interview",
@@ -104089,7 +104089,7 @@
       "churnVoluntary": "35.7",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "89.8",
-      "openRoles": 8
+      "openRoles": 7
     },
     {
       "code": "Sydney",
@@ -104335,7 +104335,7 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 16,
+    "notYetStarted": 17,
     "excludedNoSalary": 304,
     "casualsConverted": 68,
     "partTimeConverted": 47
