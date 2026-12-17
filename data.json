@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-17T01:19:39.568Z",
+  "generatedUtc": "2026-12-17T03:00:51.583Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104037,7 +104037,7 @@
   "stageDetail": [
     {
       "stage": "Phone Screen",
-      "count": 5
+      "count": 6
     },
     {
       "stage": "Declined",
@@ -104069,7 +104069,7 @@
     },
     {
       "stage": "1st Interview",
-      "count": 2
+      "count": 1
     },
     {
       "stage": "2nd Interview",
