@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-20T23:10:34.642Z",
+  "generatedUtc": "2026-12-21T06:00:50.606Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -11,9 +11,9 @@
     "femalePct": "26.3",
     "femalePctPrior": "26.4",
     "leaversMonth": 7,
-    "leaversMonthPrior": 5,
+    "leaversMonthPrior": 4,
     "leaversVoluntaryMonth": 7,
-    "leaversVoluntaryMonthPrior": 5,
+    "leaversVoluntaryMonthPrior": 4,
     "hiresMonth": 9,
     "hiresMonthPrior": 6,
     "churnTotal": "37.4",
@@ -5093,9 +5093,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "10.8",
       "churnTotal": "36.9",
       "churnVoluntary": "27.7",
@@ -104033,7 +104033,7 @@
     },
     {
       "stage": "Declined",
-      "count": 5
+      "count": 2
     },
     {
       "stage": "Needs approval",
@@ -104045,7 +104045,7 @@
     },
     {
       "stage": "Present to HM",
-      "count": 2
+      "count": 3
     },
     {
       "stage": "Offered",
@@ -104056,15 +104056,19 @@
       "count": 1
     },
     {
+      "stage": "2nd Interview",
+      "count": 2
+    },
+    {
       "stage": "Withdrawn",
       "count": 1
     },
     {
-      "stage": "1st Interview",
+      "stage": "References",
       "count": 1
     },
     {
-      "stage": "2nd Interview",
+      "stage": "1st Interview",
       "count": 1
     }
   ],
