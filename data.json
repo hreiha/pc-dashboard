@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-21T06:00:50.606Z",
+  "generatedUtc": "2026-12-21T22:01:17.623Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -104003,7 +104003,7 @@
     }
   ],
   "recruitment": {
-    "openRoles": 23,
+    "openRoles": 22,
     "filledMonth": 0,
     "avgDaysOpen": "0.0",
     "avgDaysToHire": "0.0"
@@ -104023,7 +104023,7 @@
     },
     {
       "stage": "1. Search & Secure",
-      "count": 7
+      "count": 6
     }
   ],
   "stageDetail": [
@@ -104057,7 +104057,7 @@
     },
     {
       "stage": "2nd Interview",
-      "count": 2
+      "count": 1
     },
     {
       "stage": "Withdrawn",
@@ -104085,7 +104085,7 @@
       "churnVoluntary": "35.7",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "89.8",
-      "openRoles": 7
+      "openRoles": 6
     },
     {
       "code": "Sydney",
