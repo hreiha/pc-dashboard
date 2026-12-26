@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-25T23:45:50.245Z",
+  "generatedUtc": "2026-12-26T23:26:55.171Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -10,10 +10,10 @@
     "genderNotRecorded": 0,
     "femalePct": "26.4",
     "femalePctPrior": "26.4",
-    "leaversMonth": 8,
-    "leaversMonthPrior": 4,
-    "leaversVoluntaryMonth": 8,
-    "leaversVoluntaryMonthPrior": 4,
+    "leaversMonth": 7,
+    "leaversMonthPrior": 5,
+    "leaversVoluntaryMonth": 7,
+    "leaversVoluntaryMonthPrior": 5,
     "hiresMonth": 9,
     "hiresMonthPrior": 5,
     "churnTotal": "37.7",
@@ -65860,10 +65860,10 @@
       "femalePctPrior": "50.0",
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
-      "leaversMonth": 1,
-      "leaversMonthPrior": 1,
-      "leaversVoluntaryMonth": 1,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversMonth": 0,
+      "leaversMonthPrior": 2,
+      "leaversVoluntaryMonth": 0,
+      "leaversVoluntaryMonthPrior": 2,
       "avgHeadcountLtm": "3.6",
       "churnTotal": "55.8",
       "churnVoluntary": "55.8",
@@ -66764,15 +66764,7 @@
       ],
       "last30": {
         "hireNames": [],
-        "leaverNames": [
-          {
-            "name": "Kavisinghe Arachchige Sudam Pasan Kavisinghe",
-            "date": "2026-11-26T00:00:00+00:00",
-            "costCentre": "Adelaide",
-            "type": "Voluntary cessation",
-            "voluntary": true
-          }
-        ]
+        "leaverNames": []
       }
     },
     {
@@ -103998,7 +103990,7 @@
       "headcountPrior": 289,
       "female": 76,
       "femalePct": "26.2",
-      "leaversMonth": 6,
+      "leaversMonth": 5,
       "hiresMonth": 8,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
