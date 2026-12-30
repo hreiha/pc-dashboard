@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-29T02:49:56.896Z",
+  "generatedUtc": "2026-12-30T01:14:05.679Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -14,8 +14,8 @@
     "leaversMonthPrior": 5,
     "leaversVoluntaryMonth": 6,
     "leaversVoluntaryMonthPrior": 5,
-    "hiresMonth": 9,
-    "hiresMonthPrior": 5,
+    "hiresMonth": 6,
+    "hiresMonthPrior": 8,
     "churnTotal": "37.7",
     "churnTotalPrior": "38.3",
     "churnVoluntary": "28.7",
@@ -32741,8 +32741,8 @@
       "genderNotRecorded": 0,
       "femalePct": "30.0",
       "femalePctPrior": "30.0",
-      "hiresMonth": 1,
-      "hiresMonthPrior": 0,
+      "hiresMonth": 0,
+      "hiresMonthPrior": 1,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
@@ -33728,13 +33728,7 @@
         }
       ],
       "last30": {
-        "hireNames": [
-          {
-            "name": "Asaad Al-Hilali",
-            "date": "2026-11-30T00:00:00+00:00",
-            "costCentre": "Sydney"
-          }
-        ],
+        "hireNames": [],
         "leaverNames": []
       }
     },
@@ -40007,8 +40001,8 @@
       "genderNotRecorded": 0,
       "femalePct": "66.7",
       "femalePctPrior": "100.0",
-      "hiresMonth": 2,
-      "hiresMonthPrior": 0,
+      "hiresMonth": 1,
+      "hiresMonthPrior": 1,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
@@ -40883,11 +40877,6 @@
       ],
       "last30": {
         "hireNames": [
-          {
-            "name": "Clancy Turnbull",
-            "date": "2026-11-30T00:00:00+00:00",
-            "costCentre": "Brisbane"
-          },
           {
             "name": "Asher Lee",
             "date": "2026-12-02T00:00:00+00:00",
@@ -79242,8 +79231,8 @@
       "genderNotRecorded": 0,
       "femalePct": "28.6",
       "femalePctPrior": "20.0",
-      "hiresMonth": 3,
-      "hiresMonthPrior": 1,
+      "hiresMonth": 2,
+      "hiresMonthPrior": 2,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
@@ -80161,11 +80150,6 @@
       ],
       "last30": {
         "hireNames": [
-          {
-            "name": "John Kenny",
-            "date": "2026-11-30T00:00:00+00:00",
-            "costCentre": "Sydney"
-          },
           {
             "name": "Hasini Samaranayake",
             "date": "2026-12-07T00:00:00+00:00",
@@ -103983,7 +103967,7 @@
       "female": 76,
       "femalePct": "26.2",
       "leaversMonth": 4,
-      "hiresMonth": 8,
+      "hiresMonth": 5,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     },
