@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-30T01:14:05.679Z",
+  "generatedUtc": "2026-12-31T00:54:56.868Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -10,23 +10,23 @@
     "genderNotRecorded": 0,
     "femalePct": "26.4",
     "femalePctPrior": "26.4",
-    "leaversMonth": 6,
+    "leaversMonth": 7,
     "leaversMonthPrior": 5,
     "leaversVoluntaryMonth": 6,
     "leaversVoluntaryMonthPrior": 5,
     "hiresMonth": 6,
     "hiresMonthPrior": 8,
-    "churnTotal": "37.7",
+    "churnTotal": "38.0",
     "churnTotalPrior": "38.3",
     "churnVoluntary": "28.7",
     "churnVoluntaryPrior": "28.7",
-    "ytdTotal": "20.0",
+    "ytdTotal": "20.3",
     "ytdVoluntary": "15.8",
     "regrettableLtm": "0.0",
     "regrettableCountLtm": 0,
     "regrettableShareOfLeavers": "0.0",
-    "rehireFlagMissing": 121,
-    "ytdAnnualisedTotal": "40.2",
+    "rehireFlagMissing": 122,
+    "ytdAnnualisedTotal": "40.8",
     "ytdAnnualisedTotalPrior": "43.5",
     "ytdAnnualisedVoluntary": "31.7",
     "ytdAnnualisedVoluntaryPrior": "33.4",
@@ -43,16 +43,16 @@
       "months": 11,
       "avgHeadcount": "322.5",
       "avgHeadcountValue": 322.54545454545456,
-      "leavers": 121,
+      "leavers": 122,
       "leaversVoluntary": 92,
       "leaversRegrettable": 0,
-      "total": "37.5",
+      "total": "37.8",
       "voluntary": "28.5",
       "regrettable": "0.0",
-      "totalAnnualised": "40.9",
+      "totalAnnualised": "41.2",
       "voluntaryAnnualised": "31.1",
       "regrettableShareOfLeavers": "0.0",
-      "rehireFlagMissing": 121
+      "rehireFlagMissing": 122
     },
     {
       "key": "ytd",
@@ -60,16 +60,16 @@
       "months": 11,
       "avgHeadcount": "322.5",
       "avgHeadcountValue": 322.54545454545456,
-      "leavers": 121,
+      "leavers": 122,
       "leaversVoluntary": 92,
       "leaversRegrettable": 0,
-      "total": "37.5",
+      "total": "37.8",
       "voluntary": "28.5",
       "regrettable": "0.0",
-      "totalAnnualised": "40.9",
+      "totalAnnualised": "41.2",
       "voluntaryAnnualised": "31.1",
       "regrettableShareOfLeavers": "0.0",
-      "rehireFlagMissing": 121
+      "rehireFlagMissing": 122
     },
     {
       "key": "fytd",
@@ -77,16 +77,16 @@
       "months": 5,
       "avgHeadcount": "310.0",
       "avgHeadcountValue": 310,
-      "leavers": 62,
+      "leavers": 63,
       "leaversVoluntary": 49,
       "leaversRegrettable": 0,
-      "total": "20.0",
+      "total": "20.3",
       "voluntary": "15.8",
       "regrettable": "0.0",
-      "totalAnnualised": "48.0",
+      "totalAnnualised": "48.7",
       "voluntaryAnnualised": "37.9",
       "regrettableShareOfLeavers": "0.0",
-      "rehireFlagMissing": 62
+      "rehireFlagMissing": 63
     },
     {
       "key": "last6",
@@ -94,16 +94,16 @@
       "months": 5,
       "avgHeadcount": "310.0",
       "avgHeadcountValue": 310,
-      "leavers": 62,
+      "leavers": 63,
       "leaversVoluntary": 49,
       "leaversRegrettable": 0,
-      "total": "20.0",
+      "total": "20.3",
       "voluntary": "15.8",
       "regrettable": "0.0",
-      "totalAnnualised": "48.0",
+      "totalAnnualised": "48.7",
       "voluntaryAnnualised": "37.9",
       "regrettableShareOfLeavers": "0.0",
-      "rehireFlagMissing": 62
+      "rehireFlagMissing": 63
     },
     {
       "key": "last3",
@@ -111,16 +111,16 @@
       "months": 2,
       "avgHeadcount": "301.5",
       "avgHeadcountValue": 301.5,
-      "leavers": 25,
+      "leavers": 26,
       "leaversVoluntary": 25,
       "leaversRegrettable": 0,
-      "total": "8.3",
+      "total": "8.6",
       "voluntary": "8.3",
       "regrettable": "0.0",
-      "totalAnnualised": "49.8",
+      "totalAnnualised": "51.6",
       "voluntaryAnnualised": "49.8",
       "regrettableShareOfLeavers": "0.0",
-      "rehireFlagMissing": 25
+      "rehireFlagMissing": 26
     },
     {
       "key": "lastcy",
@@ -1347,12 +1347,12 @@
       "femalePctPrior": "22.2",
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
-      "leaversMonth": 0,
+      "leaversMonth": 1,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
       "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "9.9",
-      "churnTotal": "60.5",
+      "churnTotal": "70.6",
       "churnVoluntary": "60.5",
       "turnoverPeriods": [
         {
@@ -1361,16 +1361,16 @@
           "months": 11,
           "avgHeadcount": "10.0",
           "avgHeadcountValue": 10,
-          "leavers": 6,
+          "leavers": 7,
           "leaversVoluntary": 6,
           "leaversRegrettable": 0,
-          "total": "60.0",
+          "total": "70.0",
           "voluntary": "60.0",
           "regrettable": "0.0",
-          "totalAnnualised": "65.5",
+          "totalAnnualised": "76.4",
           "voluntaryAnnualised": "65.5",
           "regrettableShareOfLeavers": "0.0",
-          "rehireFlagMissing": 6
+          "rehireFlagMissing": 7
         },
         {
           "key": "ytd",
@@ -1378,16 +1378,16 @@
           "months": 11,
           "avgHeadcount": "10.0",
           "avgHeadcountValue": 10,
-          "leavers": 6,
+          "leavers": 7,
           "leaversVoluntary": 6,
           "leaversRegrettable": 0,
-          "total": "60.0",
+          "total": "70.0",
           "voluntary": "60.0",
           "regrettable": "0.0",
-          "totalAnnualised": "65.5",
+          "totalAnnualised": "76.4",
           "voluntaryAnnualised": "65.5",
           "regrettableShareOfLeavers": "0.0",
-          "rehireFlagMissing": 6
+          "rehireFlagMissing": 7
         },
         {
           "key": "fytd",
@@ -1395,16 +1395,16 @@
           "months": 5,
           "avgHeadcount": "9.0",
           "avgHeadcountValue": 9,
-          "leavers": 1,
+          "leavers": 2,
           "leaversVoluntary": 1,
           "leaversRegrettable": 0,
-          "total": "11.1",
+          "total": "22.2",
           "voluntary": "11.1",
           "regrettable": "0.0",
-          "totalAnnualised": "26.6",
+          "totalAnnualised": "53.3",
           "voluntaryAnnualised": "26.6",
           "regrettableShareOfLeavers": "0.0",
-          "rehireFlagMissing": 1
+          "rehireFlagMissing": 2
         },
         {
           "key": "last6",
@@ -1412,16 +1412,16 @@
           "months": 5,
           "avgHeadcount": "9.0",
           "avgHeadcountValue": 9,
-          "leavers": 1,
+          "leavers": 2,
           "leaversVoluntary": 1,
           "leaversRegrettable": 0,
-          "total": "11.1",
+          "total": "22.2",
           "voluntary": "11.1",
           "regrettable": "0.0",
-          "totalAnnualised": "26.6",
+          "totalAnnualised": "53.3",
           "voluntaryAnnualised": "26.6",
           "regrettableShareOfLeavers": "0.0",
-          "rehireFlagMissing": 1
+          "rehireFlagMissing": 2
         },
         {
           "key": "last3",
@@ -1429,16 +1429,16 @@
           "months": 2,
           "avgHeadcount": "9.0",
           "avgHeadcountValue": 9,
-          "leavers": 0,
+          "leavers": 1,
           "leaversVoluntary": 0,
           "leaversRegrettable": 0,
-          "total": "0.0",
+          "total": "11.1",
           "voluntary": "0.0",
           "regrettable": "0.0",
-          "totalAnnualised": "0.0",
+          "totalAnnualised": "66.6",
           "voluntaryAnnualised": "0.0",
           "regrettableShareOfLeavers": "0.0",
-          "rehireFlagMissing": 0
+          "rehireFlagMissing": 1
         },
         {
           "key": "lastcy",
@@ -2021,10 +2021,18 @@
             "UK": 0
           },
           "hires": 0,
-          "leavers": 0,
+          "leavers": 1,
           "leaversVoluntary": 0,
           "hireNames": [],
-          "leaverNames": []
+          "leaverNames": [
+            {
+              "name": "Emily Chan",
+              "date": "2026-12-31T00:00:00+00:00",
+              "costCentre": "Sydney",
+              "type": "",
+              "voluntary": false
+            }
+          ]
         }
       ],
       "turnoverSeries": [
@@ -2360,7 +2368,15 @@
       ],
       "last30": {
         "hireNames": [],
-        "leaverNames": []
+        "leaverNames": [
+          {
+            "name": "Emily Chan",
+            "date": "2026-12-31T00:00:00+00:00",
+            "costCentre": "Sydney",
+            "type": "",
+            "voluntary": false
+          }
+        ]
       }
     },
     {
@@ -103966,7 +103982,7 @@
       "headcountPrior": 289,
       "female": 76,
       "femalePct": "26.2",
-      "leaversMonth": 4,
+      "leaversMonth": 5,
       "hiresMonth": 5,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
@@ -104074,10 +104090,10 @@
       "headcount": 61,
       "female": 12,
       "femalePct": "19.7",
-      "leaversLtm": 33,
+      "leaversLtm": 34,
       "leaversVoluntary": 27,
       "leaversRegrettable": 0,
-      "churnTotal": "50.1",
+      "churnTotal": "51.6",
       "churnVoluntary": "41.0",
       "churnRegrettable": "0.0",
       "avgHeadcountLtm": "65.9",
@@ -104200,9 +104216,9 @@
       "headcount": 82,
       "female": 19,
       "femalePct": "23.2",
-      "leaversLtm": 42,
+      "leaversLtm": 43,
       "leaversVoluntary": 34,
-      "churnTotal": "46.3",
+      "churnTotal": "47.4",
       "churnVoluntary": "37.5",
       "avgHeadcountLtm": "90.7",
       "activeRoles": 7
